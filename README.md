@@ -122,6 +122,7 @@ The report is designed for **zero-tab-hunting navigation** using dedicated actio
 ## Author
 
 **Mazen Ali**  
-Data Analyst | Power BI & Business Intelligence  
+Computer Science Student (Data Analysis Track) @ Menoufia National University (MNU) | Data Analyst & Power BI Developer  
+- LinkedIn: [Mazen Baza](https://www.linkedin.com/in/mazen-baza-75899b329/)
 - GitHub: [@mazenbaza18](https://github.com/mazenbaza18)
 - Email: mazenbaza188@gmail.com
