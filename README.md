@@ -6,7 +6,7 @@
 ![Excel](https://img.shields.io/badge/Microsoft%20Excel-Source%20Data-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Status](https://img.shields.io/badge/Pages-36%20Interactive%20Views-success?style=for-the-badge)
 
-An end-to-end **Business Intelligence & Financial Collection Analytics** solution built in **Microsoft Power BI** for **Memaar Al Morshedy** (developed as the Route Academy Data Analysis Diploma Graduation Project).
+An end-to-end **Business Intelligence & Financial Collection Analytics** solution built in **Microsoft Power BI** for **Memaar Al Morshedy** (developed as the Final Power BI Project in the Route Academy Data Analysis Diploma).
 
 The dashboard tracks **73,943 total advertised units** and **3,088 sold contracts** totaling **18.64 Billion EGP** in unit value across **8 major residential and coastal developments**, giving executive management full visibility into invoiced installments, collected cash, bank financing exposure, and collection risk—without ever opening raw Excel spreadsheets.
 
